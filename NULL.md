@@ -1,1 +1,1 @@
-Ja ist den heut schon Donnerstag?!
+Ja ist denn heut schon Donnerstag?!
