@@ -1,0 +1,1 @@
+Ja ist den heut schon Donnerstag?!
